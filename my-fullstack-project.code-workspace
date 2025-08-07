@@ -1,0 +1,17 @@
+{
+  "folders": [
+    {
+      "name": "Frontend (Next.js)",
+      "path": "frontend"
+    },
+    {
+      "name": "Backend (Laravel)",
+      "path": "backend"
+    },
+    {
+      "name": "Root",
+      "path": "."
+    }
+  ],
+  "settings": {}
+}
